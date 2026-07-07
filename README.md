@@ -2,7 +2,7 @@
 
 ## Team Roster
 Solo Project
-Name: [Ilagay mo name mo]
+Name: Lynde Lou D. Lapad
 Date: July 7, 2026
 
 ## Business Problem
@@ -21,3 +21,5 @@ Tool: Meta AI - 7/7/26
 Prompt: 5 CRUD app ideas
 Picked: Tutoring Center
 Why: Related to capstone
+
+Testing branch protect
