@@ -2,7 +2,7 @@
 
 ## Team Roster
 Solo Project
-Name: [Ilagay mo name mo]
+Name: Lapad, Lynde Lou D.
 Date: July 7, 2026
 
 ## Business Problem
